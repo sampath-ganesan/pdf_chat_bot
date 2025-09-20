@@ -1,0 +1,6 @@
+numpy
+ollama
+llama2
+PyPDF2
+chromadb
+tenacity
