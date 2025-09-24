@@ -63,10 +63,10 @@ class ResponseHelper:
                         if score >= min_score]
         return filtered_results
 
-    def generate_response(query: str):
+    def generate_response(self, query: str):
         """Generate a response using the retrieved context with strict ground rules"""
         model_name = "llama2"
-        retrieved = ResponseHelper.retrieve(query)
+        retrieved = self.retrieve(query)
         
         if not retrieved:
             print("I cannot find any relevant information in the documents to answer your question.")

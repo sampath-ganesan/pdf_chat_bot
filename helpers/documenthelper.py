@@ -71,9 +71,10 @@ def load_pdf_content(pdf_path: str, chunk_size: int = 1000) -> List[str]:
 def load_documents(pdf_directory: str) -> List[str]:
     """Load all PDFs from a directory"""
     all_chunks = []
-    for filename in os.listdir(pdf_directory):
+    pdfs = "./pdfs"
+    for filename in os.listdir(pdfs):
         if filename.lower().endswith('.pdf'):
-            pdf_path = os.path.join(pdf_directory, filename)
+            pdf_path = os.path.join(pdfs, filename)
             print(f"Loading {filename}...")
             all_chunks.extend(load_pdf_content(pdf_path))
     return all_chunks
